@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:keepScreenOn="true">
+
+    <!-- Emergency button -->
+    <FrameLayout
+        android:id="@+id/btn_emergency"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/emergency_button_height"
+        android:background="@drawable/bg_emergency_button"
+        android:layout_margin="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="@string/tts_emergency_calling">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_emergency"
+            android:contentDescription="@null" />
+
+    </FrameLayout>
+
+    <!-- Contact grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_contacts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    <!-- Empty state hint -->
+    <TextView
+        android:id="@+id/tv_empty_hint"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:visibility="gone"
+        android:text="@string/empty_hint"
+        android:textSize="24sp"
+        android:textColor="@color/text_secondary"
+        tools:visibility="visible" />
+
+    <!-- Bottom navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height"
+        android:orientation="horizontal"
+        android:background="@color/nav_bg"
+        android:elevation="8dp">
+
+        <FrameLayout
+            android:id="@+id/btn_add_contact"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="@string/tts_add_contact">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_add_contact"
+                android:tint="@color/nav_icon"
+                android:contentDescription="@null" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_dial_pad"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="@string/tts_dial_pad">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_dial_pad"
+                android:tint="@color/call_green"
+                android:contentDescription="@null" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+</LinearLayout>

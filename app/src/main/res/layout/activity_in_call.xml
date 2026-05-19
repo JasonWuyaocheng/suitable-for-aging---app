@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:keepScreenOn="true"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <!-- Spacer -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Contact photo -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/in_call_photo_size"
+        android:layout_height="@dimen/in_call_photo_size"
+        app:cardCornerRadius="100dp"
+        app:cardElevation="4dp"
+        app:strokeWidth="0dp">
+
+        <ImageView
+            android:id="@+id/iv_contact_photo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- In-call pulse indicator -->
+    <View
+        android:id="@+id/v_pulse_indicator"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_pulse_dot" />
+
+    <!-- Spacer -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Toggle buttons: Speaker + Mute -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <FrameLayout
+            android:id="@+id/btn_speaker"
+            android:layout_width="@dimen/in_call_toggle_size"
+            android:layout_height="@dimen/in_call_toggle_size"
+            android:layout_marginEnd="32dp"
+            android:background="@drawable/bg_in_call_toggle"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_speaker"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_speaker" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/btn_mute"
+            android:layout_width="@dimen/in_call_toggle_size"
+            android:layout_height="@dimen/in_call_toggle_size"
+            android:layout_marginStart="32dp"
+            android:background="@drawable/bg_in_call_toggle"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_mute"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_mute" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Spacer -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="32dp" />
+
+    <!-- End call button -->
+    <FrameLayout
+        android:id="@+id/btn_end_call"
+        android:layout_width="@dimen/end_call_button_size"
+        android:layout_height="@dimen/end_call_button_size"
+        android:background="@drawable/bg_end_call_button"
+        android:clickable="true"
+        android:focusable="true"
+        android:elevation="4dp">
+
+        <ImageView
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_end_call"
+            android:tint="#FFFFFF" />
+
+    </FrameLayout>
+
+    <!-- Spacer -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="0.5" />
+
+</LinearLayout>

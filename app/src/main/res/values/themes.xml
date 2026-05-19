@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme: high contrast, no action bar -->
+    <style name="Theme.ElderlyPhone" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/call_green</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <!-- Immersive: hide status bar for elderly-user screens -->
+    <style name="Theme.ElderlyPhone.Immersive" parent="Theme.ElderlyPhone">
+        <item name="android:windowFullscreen">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Setup theme: for caregiver, uses Toolbar from layout -->
+    <style name="Theme.ElderlyPhone.Setup" parent="Theme.ElderlyPhone">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

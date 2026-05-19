@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">适老通话</string>
+
+    <!-- TTS spoken phrases in Cantonese (NOT displayed as UI text) -->
+    <string name="tts_calling">打緊電話俾 %1$s</string>
+    <string name="tts_emergency_calling">打緊緊急電話</string>
+    <string name="tts_call_ended">電話收咗線</string>
+    <string name="tts_no_contacts">要加咗聯絡人先</string>
+    <string name="tts_add_contact">加聯絡人</string>
+    <string name="tts_dial_pad">撥號鍵盤</string>
+    <string name="tts_home">返去主頁</string>
+    <string name="tts_speaker_on">免提開咗</string>
+    <string name="tts_speaker_off">免提閂咗</string>
+    <string name="tts_mute_on">靜音開咗</string>
+    <string name="tts_mute_off">靜音閂咗</string>
+
+    <!-- Empty state -->
+    <string name="empty_hint">按下边个掣加联系人</string>
+
+    <!-- Setup screen labels (caregiver - Simplified Chinese) -->
+    <string name="setup_title">联系人管理</string>
+    <string name="setup_phone_hint">电话号码</string>
+    <string name="setup_name_hint">语音播报名</string>
+    <string name="setup_photo_hint">点击拍照</string>
+    <string name="setup_frequent">常用联系人</string>
+    <string name="setup_save">保存</string>
+    <string name="setup_delete">删除</string>
+    <string name="setup_confirm_delete">确认删除此联系人？</string>
+    <string name="emergency_number_title">紧急号码设置</string>
+
+    <!-- Permissions -->
+    <string name="permission_call_title">需要通话权限</string>
+    <string name="permission_call_reason">需要使用通话功能拨打电话</string>
+    <string name="permission_camera_reason">需要使用相机拍联系人照片</string>
+</resources>
