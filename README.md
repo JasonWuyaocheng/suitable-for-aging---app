@@ -142,9 +142,4 @@ cd suitable-for-aging---app
 - 作者: [Your Name]
 - 邮箱: [Your Email]
 
-## 相关链接
 
-- Gitee 官方博客: [blog.gitee.com](https://blog.gitee.com)
-- 探索优秀开源项目: [https://gitee.com/explore](https://gitee.com/explore)
-- GVP 最有价值开源项目: [https://gitee.com/gvp](https://gitee.com/gvp)
-- Gitee 使用手册: [https://gitee.com/help](https://gitee.com/help)
